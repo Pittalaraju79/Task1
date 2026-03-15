@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Wave Training | Future-Ready Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🌊 Next Wave Training</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#register">Register</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Next Wave Training</h1>
+            <p>Empowering Your Future with Quality Education</p>
+            
+            <div class="media-container">
+                <div class="video-box">
+                    <h3>LEARN TO CODE</h3>
+                    <video controls width="100%">
+                        <source src="intro-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="audio-box">
+                    <p>Listen to our Student Testimonials:</p>
+                    <audio controls>
+                        <source src="testimonial.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <h2>Our Courses</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <h3>Web Development:</h3>
+                <ul>
+                    <li>HTML & CSS</li>
+                    <li>JavaScript</li>
+                    <li>React JS</li>
+                </ul>
+            </div>
+            <div class="course-card">
+                <h3>Programming Languages:</h3>
+                <ol>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C++</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="schedule">
+        <div class="table-container">
+            <h2>Course Schedule</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Trainer</th>
+                        <th>Duration</th>
+                        <th>Mode</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML & CSS</td>
+                        <td>Raju</td>
+                        <td>2 Weeks</td>
+                        <td>Online</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                        <td>Mr. Rahul</td>
+                        <td>4 Weeks</td>
+                        <td>Offline</td>
+                    </tr>
+                    <tr>
+                        <td>React JS</td>
+                        <td>Mrs. Anita</td>
+                        <td>3 Weeks</td>
+                        <td>Online</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="register" class="registration">
+        <div class="form-card">
+            <h2>Student Registration</h2>
+            <form>
+                <div class="input-row">
+                    <label>Name:</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="input-row">
+                    <label>Email:</label>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-row">
+                    <label>Phone:</label>
+                    <input type="tel" placeholder="Phone Number">
+                </div>
+                <div class="input-row">
+                    <label>Select Course:</label>
+                    <select>
+                        <option>HTML & CSS</option>
+                        <option>Java</option>
+                        <option>React JS</option>
+                        <option>Python</option>
+                    </select>
+                </div>
+                <div class="input-row">
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <input type="radio" name="gender" value="male" id="male"> <label for="male">Male</label>
+                        <input type="radio" name="gender" value="female" id="female"> <label for="female">Female</label>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <label>Message:</label>
+                    <textarea rows="3" placeholder="Tell us about your goals..."></textarea>
+                </div>
+                <button type="submit" class="reg-btn">Register Now</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>

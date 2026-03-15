@@ -1,0 +1,100 @@
+/* Styling for Next Wave Training */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { 
+    background: #1e2a38; 
+    color: #ffffff; 
+    background-image: linear-gradient(135deg, #1e2a38 0%, #0d141b 100%);
+    background-attachment: fixed;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b1118;
+    padding: 15px 8%;
+    border-bottom: 2px solid #34495e;
+    position: sticky; top: 0; z-index: 1000;
+}
+.logo { font-size: 1.5rem; font-weight: bold; color: #ecf0f1; }
+.nav-links { list-style: none; display: flex; }
+.nav-links li { margin-left: 15px; }
+.nav-links a { 
+    color: #bdc3c7; 
+    text-decoration: none; 
+    padding: 8px 12px; 
+    border-radius: 4px; 
+    transition: 0.3s;
+}
+.nav-links a:hover, .nav-links a.active { background: #2c3e50; color: #fff; }
+
+/* Sections */
+section { padding: 80px 10%; text-align: center; }
+
+/* Hero Section */
+.hero { border-bottom: 1px solid rgba(255,255,255,0.1); }
+.hero h1 { font-size: 2.8rem; margin-bottom: 10px; }
+.media-container { margin-top: 30px; }
+.video-box { 
+    background: #000; 
+    border: 8px solid #34495e; 
+    max-width: 600px; 
+    margin: 20px auto; 
+    border-radius: 10px; 
+    overflow: hidden;
+}
+.audio-box { margin-top: 15px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 50px; }
+
+/* Course Section */
+.course-grid { display: flex; gap: 20px; justify-content: center; margin-top: 30px; }
+.course-card { 
+    background: rgba(255,255,255,0.05); 
+    padding: 30px; 
+    border-radius: 12px; 
+    text-align: left;
+    width: 300px;
+    border-left: 5px solid #c0392b;
+}
+
+/* Schedule Table */
+.table-container { overflow-x: auto; }
+table { 
+    width: 100%; 
+    margin-top: 20px; 
+    border-collapse: collapse; 
+    background: #f9f9f9; 
+    color: #2c3e50;
+    border-radius: 10px; overflow: hidden;
+}
+th { background: #c0392b; color: white; padding: 18px; text-transform: uppercase; }
+td { padding: 15px; border-bottom: 1px solid #ddd; }
+tr:nth-child(even) { background: #edeff0; }
+
+/* Registration Form */
+.form-card { 
+    background: rgba(255,255,255,0.1); 
+    padding: 40px; 
+    border-radius: 15px; 
+    max-width: 550px; 
+    margin: 0 auto; 
+}
+.input-row { margin-bottom: 20px; text-align: left; }
+.input-row label { display: block; margin-bottom: 8px; font-weight: bold; }
+.input-row input, .input-row select, .input-row textarea { 
+    width: 100%; padding: 12px; border-radius: 6px; border: none; outline: none;
+}
+.radio-group { display: flex; gap: 15px; align-items: center; }
+.reg-btn { 
+    background: #c0392b; 
+    color: white; 
+    border: none; 
+    padding: 15px 40px; 
+    font-size: 1.1rem; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(192, 57, 43, 0.3);
+}
+.reg-btn:hover { background: #e74c3c; transform: translateY(-2px); transition: 0.2s; }
